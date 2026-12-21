@@ -68,6 +68,10 @@ Abre en el navegador la URL local que muestre Vite (habitualmente `http://localh
 npm run build
 ```
 
+### Despliegue en GitHub Pages (HTTPS para Android/móvil)
+
+El workflow [deploy-pages.yml](.github/workflows/deploy-pages.yml) ejecuta `npm test` y `npm run build` con `VITE_BASE_PATH=/<repo>/` en cada push a `main` y publica la aplicación por HTTPS en GitHub Pages (`https://eduardo532.github.io/Identificador_voz/`), cumpliendo con el requisito de contexto seguro para `getUserMedia` en navegadores Android.
+
 ### Ejecución de pruebas automatizadas
 
 ```bash
